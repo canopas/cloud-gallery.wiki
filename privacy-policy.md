@@ -2,7 +2,7 @@
 
 **Effective Date: 24 April, 2024**
 
-This Privacy Policy describes how Canopas Software LLP collects, uses, and discloses your information in connection with your use of our mobile application, Cloud Gallery ("App").
+This Privacy Policy describes how Canopas Software LLP collects, uses, and discloses your information in connection with your use of our mobile application, Cloud Gallery App.
 
 **Information We Collect**
 
