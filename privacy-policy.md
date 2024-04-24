@@ -82,4 +82,4 @@ We may update this Privacy Policy periodically. We will notify you of any change
 If you have any questions about this Privacy Policy, please contact us at:
 
 * Email: [contact@canopas.com](mailto:contact@canopas.com)
-* Website: [Canopas Software LLP] (https://www.canopas.com/)
+* Website: [Canopas Software LLP](https://www.canopas.com/)
