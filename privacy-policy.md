@@ -71,7 +71,7 @@ We may update this Policy from time to time. We will notify you of any changes b
 
 If you have any questions about this Policy, please contact us at:
 
-By email: [contact@canopas.com](mailto:contact@canopas.com)
+By email: [contact@canopas.com](mailto:contact@canopas.com)    
 By website: [Canopas Software LLP](https://www.canopas.com/)
 
 
