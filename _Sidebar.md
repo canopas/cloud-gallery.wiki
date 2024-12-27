@@ -1,1 +1,0 @@
-<a href="https://canopas.com/contact"><img src="https://github.com/canopas/cloud-gallery/blob/main/cta/cta-button.png" height=45></a>
