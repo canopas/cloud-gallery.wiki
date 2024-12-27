@@ -6,7 +6,7 @@ The Cloud Galler is a Flutter-based application designed to manage media across 
 - **Purpose:**
   - Acts as the core Flutter application.
   - Contains UI-related code and configurations.
-  - Manages routing and native platform-specific setups.
+  - Manages routing and native platform-specific configurations.
 - **Responsibilities:**
   - Flutter screens and navigation logic.
   - Integration of platform-specific features.
