@@ -1,5 +1,3 @@
-<p align="center"> <a href="https://canopas.com/contact"><img src="https://github.com/canopas/cloud-gallery/blob/main/cta/cta-banner.png"></a></p>
-
 The Cloud Galler is a Flutter-based application designed to manage media across cloud and local storage. The project is modularized into distinct parts to ensure a clean architecture and better maintainability. Here’s an overview of the current structure:
 
 ## Project Modules
