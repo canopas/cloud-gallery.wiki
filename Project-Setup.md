@@ -1,3 +1,5 @@
+<p align="center"> <a href="https://canopas.com/contact"><img src="https://github.com/canopas/cloud-gallery/blob/main/cta/cta-banner.png"></a></p>
+
 Ensure you have the latest stable versions of Flutter and Android Studio installed, along with the Flutter and Dart plugins.
 After that, you can either clone this repository or import the project directly into Android Studio by following the steps outlined in the [documentation](https://developer.android.com/jetpack/compose/setup#sample).
 
