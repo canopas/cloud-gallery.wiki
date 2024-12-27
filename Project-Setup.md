@@ -29,5 +29,5 @@ Create a `secrets.dart` file at the following path inside the `data/apis/network
 1. Run `flutter pub get` in the `app`, `data`, and `style` modules to fetch all required dependencies.
 2. Run `./build_watch` in the base directory in a new terminal window to generate the necessary files.
 
-### Setup Complete! 🎉
+#### Setup Complete! 🎉
 You have successfully set up the project. Now, you can start developing and customizing the app. If you encounter any issues or need further assistance, refer to the documentation or use the [discussion](https://github.com/canopas/cloud-gallery/discussions/categories/support) to reach out to us for help.
