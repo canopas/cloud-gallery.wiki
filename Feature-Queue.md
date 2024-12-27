@@ -6,4 +6,6 @@
 
 - **Improved User Experience**: We’re dedicated to enhancing the user experience and will soon be adding new features and improvements to make your app usage even better.
 
+- **Upload Media from Google Photos to Cloud**: Effortlessly upload your media from Google Photos to your cloud storage, keeping all your photos and videos in one place.
+
 - **More Cloud Providers Coming Soon**: We’re working on adding support for more cloud providers, giving you even more options for managing your files.
