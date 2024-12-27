@@ -1,3 +1,5 @@
+<p align="center"> <a href="https://canopas.com/contact"><img src="https://github.com/canopas/cloud-gallery/blob/main/cta/cta-banner.png"></a></p>
+
 Cloud Gallery is owned and maintained by the [Canopas team](https://canopas.com/).
 
 You can follow them on X at [@canopassoftware](https://x.com/canopassoftware) for
