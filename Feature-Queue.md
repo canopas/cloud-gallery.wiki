@@ -1,5 +1,3 @@
-- **Organize with Custom Folders & Albums**: Easily create custom folders and albums to keep your media files well-organized, making it simple to categorize and manage your photos and videos.
-
 - **Seamless Sharing Between Clouds**: Effortlessly share your media files between Google Drive and Dropbox, allowing you to manage and access your files across multiple cloud services.
 
 - **Advanced Search & Filtering**: Find your media files quickly with powerful search and filter options, so you can easily locate specific photos and videos.
